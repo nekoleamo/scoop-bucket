@@ -1,17 +1,17 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "description": "packnest 桌面端（GUI；只做 pk 的可视化补充，必须先有 CLI）",
   "homepage": "https://gitee.com/null_593_5354/packnest",
   "license": "MIT",
   "depends": "packnest",
   "architecture": {
     "64bit": {
-      "url": "https://gitee.com/null_593_5354/packnest/releases/download/gui-v0.14.0/packnest-desktop_0.14.0_windows_amd64.zip",
-      "hash": "501f2066aa31c9c5c3c979d098eb9c6332e0ae9a21db4c87f65a39c9364c990b"
+      "url": "https://gitee.com/null_593_5354/packnest/releases/download/gui-v0.15.0/packnest-desktop_0.15.0_windows_amd64.zip",
+      "hash": "eb4dc4d872b0264e85dc4be24904147539f39dc0aa1ad4411a1287a960285065"
     },
     "arm64": {
-      "url": "https://gitee.com/null_593_5354/packnest/releases/download/gui-v0.14.0/packnest-desktop_0.14.0_windows_arm64.zip",
-      "hash": "dbf6d37a7234cb9bdc1ae635be361a6c661e339015220ebd1edc51a0a24086af"
+      "url": "https://gitee.com/null_593_5354/packnest/releases/download/gui-v0.15.0/packnest-desktop_0.15.0_windows_arm64.zip",
+      "hash": "eb4184cb160d33e4e9d61fea79c12f0d2bee5b0f885746264542d6f22eccfc23"
     }
   },
   "shortcuts": [["pk-desktop.exe", "packnest"]],
